@@ -1,0 +1,115 @@
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.tmp
+*.swp
+
+# Visual Studio / .NET
+# Build folders
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+*.log
+
+# User-specific files
+*.user
+*.userprefs
+*.csproj.user
+*.vcxproj.user
+*.suo
+
+# VS metadata
+.vs/
+*.ncb
+*.sdf
+*.mdb
+*.pidb
+
+# Build outputs
+*.exe
+*.dll
+*.pdb
+*.appx
+*.app
+*.msi
+*.nupkg
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+*.nuget.props
+*.nuget.targets
+
+# Rider / JetBrains
+.idea/
+*.iml
+out/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.cache/
+.next/
+.nuxt/
+public/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+ENV/
+env/
+env.bak/
+pip-log.txt
+
+# Environment and secrets
+.env
+.env.*
+local.settings.json
+secrets.json
+
+# Containers
+docker-compose.override.yml
+*.dockerignore
+
+# Coverage / reports
+coverage/
+coverage*.json
+*.lcov
+coverage-report/
+
+# Databases / data files
+*.sqlite
+*.db
+*.bak
+
+# Misc
+*.log
+*.tmp
+*.cache
+.cache/
+*.DS_Store
+
+# Locks and generated files
+*.lock
+.idea/
+.vscode/
