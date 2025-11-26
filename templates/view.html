@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LOBC Viewer</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta http-equiv="refresh" content="5">
+</head>
+<body>
+    <header class="topbar">
+        <h2>Broadcast Viewer</h2>
+    </header>
+
+    <div class="container">
+        <div class="card">
+
+            <div class="content-label">Current Broadcast</div>
+
+            <div class="content-box" id="content-box">
+                {{ content|safe }}
+            </div>
+
+            <div class="btn-row">
+                <button onclick="copyContent()" class="btn secondary">Copy Text</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyContent() {
+            const text = document.getElementById("content-box").innerText;
+            navigator.clipboard.writeText(text);
+            alert("Copied to clipboard");
+        }
+    </script>
+</body>
+</html>
